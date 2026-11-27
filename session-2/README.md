@@ -119,7 +119,7 @@ Resolved IP : 192.168.1.20, 192.168.1.21
 
 ### Client Lookup Output
 
-Resolving public domains (`yahoo.com`, `google.com`) interactively over UDP:
+Resolving public domain (`google.com`) interactively over UDP:
 
 ![DNS Client Interactive Output](screenshots/client-demo.png)
 
@@ -127,7 +127,7 @@ Resolving public domains (`yahoo.com`, `google.com`) interactively over UDP:
 
 The server listens concurrently on `127.0.0.1:8053` for both UDP and TCP requests, logging client endpoints, query types, resolution source (`LOCAL`, `CACHE`, `UPSTREAM`), and resolved IP addresses:
 
-![DNS Server Output](screenshots/server-demo.jpg)
+![DNS Server Output](screenshots/server-demo.png)
 
 ### Sample CLI Results
 
