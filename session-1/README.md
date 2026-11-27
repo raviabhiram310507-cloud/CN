@@ -1,6 +1,6 @@
-# Session 1 — Network Hardware & Connectivity Troubleshooting
+# Session 1 — Network Hardware Components and Network Troubleshooting
 
-Detailed study notes and reference guide covering small-office network hardware, IP configuration, diagnostic commands, and systematic troubleshooting.
+Lab notes covering standard network hardware components, small-office network setup, configuration and diagnostic commands, and step-by-step connectivity troubleshooting.
 
 ## Included Document
 
@@ -8,19 +8,11 @@ Detailed study notes and reference guide covering small-office network hardware,
 
 ## Topics Covered
 
-1. Introduction to computer networks (`PAN`, `LAN`, `WLAN`, `MAN`, `WAN`)
-2. Basic network concepts and addressing (IP, MAC, subnet mask, gateway)
-3. Network Interface Card (NIC)
-4. Network switches
-5. Routers and gateways
-6. Network cables and connectors
-7. Other common network devices
-8. How a small office network is connected
-9. IP configuration: DHCP, static IP, and DNS
-10. Configuration commands
-11. Diagnostic and troubleshooting commands
-12. Systematic troubleshooting methodology
-13. Common small-office problems and solutions
-14. Network security and good practices
-15. Practical lab: troubleshoot a small office
-16. Quick revision, glossary, and questions
+1. Aim
+2. Network Hardware Components (`NIC`, `Switch`, `Router`, `Network Cables`, `Modem`, `Wireless Access Point`)
+3. Small Office Network Setup
+4. Network Configuration Commands (`ipconfig`, `getmac`)
+5. Network Diagnostic Commands (`ping`, `tracert`, `nslookup`, `arp`, `netstat`, `pathping`)
+6. Troubleshooting Connectivity Issues
+7. Common Network Problems and Solutions
+8. Result
