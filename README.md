@@ -8,6 +8,7 @@ Coursework, study notes, and socket programming labs for Computer Networks, orga
 | --- | --- | --- | --- |
 | **Session 1** | Network Hardware & Connectivity Troubleshooting (`.docx` notes) | [session-1/](session-1/) | `session-1` |
 | **Session 2** | UDP/TCP DNS Client-Server Socket Application | [session-2/](session-2/) | `session-2` |
+| **Session 3** | Connectionless UDP Real-Time Chat & Game Server | [session-3/](session-3/) | `main` |
 
 ## Branch Structure
 
@@ -33,5 +34,26 @@ Run tests:
 
 ```bash
 cd session-2
+python -m unittest discover -v
+```
+
+## Quick Run — Session 3 (Connectionless UDP Chat & Game)
+
+```bash
+cd session-3
+python udp_server.py
+```
+
+In one or more additional terminals:
+
+```bash
+cd session-3
+python udp_client.py
+```
+
+Run tests:
+
+```bash
+cd session-3
 python -m unittest discover -v
 ```
