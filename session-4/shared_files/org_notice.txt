@@ -1,0 +1,4 @@
+Organization Shared Repository Notice
+======================================
+Welcome to the internal TCP File & Text Sharing Server.
+Use ':upload <file>' to share documents or ':download org_notice.txt' to test downloads.
