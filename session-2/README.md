@@ -16,14 +16,19 @@ A lightweight, multi-threaded DNS client-server application built in Python usin
 
 ```text
 .
-├── dns_protocol.py   # Shared protocol encoding/decoding, validation, and TCP framing
-├── dns_server.py     # Multi-threaded UDP/TCP socket server, resolver, and TTL cache
-├── dns_client.py     # CLI and interactive DNS client
-├── dns_records.json  # Local DNS zone database (A, AAAA, CNAME records)
-├── test_dns_app.py   # Unit and socket integration test suite
-├── screenshots/      # Client and server demo screenshots
+├── dns_protocol.py                        # Shared protocol encoding/decoding, validation, and TCP framing
+├── dns_server.py                          # Multi-threaded UDP/TCP socket server, resolver, and TTL cache
+├── dns_client.py                          # CLI and interactive DNS client
+├── dns_records.json                       # Local DNS zone database (A, AAAA, CNAME records)
+├── test_dns_app.py                        # Unit and socket integration test suite
+├── DNS_Client_Server_Documentation.docx   # Detailed Session 2 documentation & embedded screenshots
+├── screenshots/                           # Client and server demo screenshots
 └── README.md
 ```
+
+## Documentation
+
+- [DNS_Client_Server_Documentation.docx](DNS_Client_Server_Documentation.docx)
 
 ## Getting Started
 
