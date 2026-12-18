@@ -9,6 +9,7 @@ Coursework, study notes, and socket programming labs for Computer Networks, orga
 | **Session 1** | Network Hardware & Connectivity Troubleshooting (`.docx` notes) | [session-1/](session-1/) | `session-1` |
 | **Session 2** | UDP/TCP DNS Client-Server Socket Application | [session-2/](session-2/) | `session-2` |
 | **Session 3** | Connectionless UDP Real-Time Chat & Game Server | [session-3/](session-3/) | `main` |
+| **Session 5** | Transport Layer Echo Server/Client & TCP Chat App | [session-5/](session-5/) | `main` |
 
 ## Branch Structure
 
@@ -55,5 +56,30 @@ Run tests:
 
 ```bash
 cd session-3
+python -m unittest discover -v
+```
+
+## Quick Run — Session 5 (Transport Layer Echo & TCP Chat)
+
+Echo server & client:
+
+```bash
+cd session-5
+python echo_server.py
+python echo_client.py
+```
+
+TCP chat server & clients:
+
+```bash
+cd session-5
+python chat_server.py
+python chat_client.py --name client1
+```
+
+Run tests:
+
+```bash
+cd session-5
 python -m unittest discover -v
 ```
